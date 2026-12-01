@@ -1,0 +1,1174 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* =====================================
+   PHARMACY PORTAL 2.0
+   MIDNIGHT BLUE & LAVENDER HAZE
+===================================== */
+
+:root {
+    --midnight: #0E1D47;
+    --lavender: #D3C5F6;
+    --light-lavender: #EDE7FC;
+    --background: #F9F7FF;
+    --white: #FFFFFF;
+    --muted: #66708A;
+    --border: #E2DAF5;
+}
+
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background: var(--background);
+    color: var(--midnight);
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+
+/* =====================================
+   HEADER AND NAVIGATION
+===================================== */
+
+header,
+.site-header,
+.main-header {
+    background: var(--midnight);
+    color: var(--white);
+    padding: 25px 7%;
+}
+
+.header-container,
+.header-inner,
+.nav-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.brand,
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: white;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: var(--lavender);
+    color: var(--midnight);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+header h1,
+.brand-text h1 {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.brand-text small,
+.brand small,
+.logo small {
+    color: var(--lavender);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+nav a {
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--lavender);
+}
+
+nav .nav-button {
+    background: var(--lavender);
+    color: var(--midnight);
+    padding: 13px 25px;
+    border-radius: 30px;
+}
+
+nav .nav-button:hover {
+    background: white;
+    color: var(--midnight);
+}
+
+
+/* =====================================
+   HOMEPAGE HERO
+===================================== */
+
+.hero-section,
+.hero {
+    display: grid;
+    grid-template-columns: 55% 45%;
+    min-height: 680px;
+    background: var(--lavender);
+    overflow: hidden;
+}
+
+.hero-content,
+.hero-text,
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 90px 12%;
+}
+
+.hero-label,
+.hero-tag,
+.eyebrow {
+    display: block;
+    color: var(--midnight);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero-label i {
+    margin-right: 8px;
+}
+
+.hero-section h2,
+.hero-section h1,
+.hero h1,
+.hero h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(40px, 4.5vw, 72px);
+    line-height: 1.15;
+    font-weight: 600;
+    color: var(--midnight);
+    margin-bottom: 30px;
+}
+
+.hero-content p,
+.hero-text p,
+.hero-left p {
+    font-size: 16px;
+    color: #475372;
+    line-height: 1.9;
+    max-width: 540px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons,
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-image,
+.hero-right {
+    position: relative;
+    min-height: 680px;
+    overflow: hidden;
+}
+
+.hero-image img,
+.hero-right img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.btn-primary,
+.btn-outline,
+.btn-secondary,
+.primary-btn,
+.secondary-btn,
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary,
+.primary-btn {
+    background: var(--midnight);
+    color: white;
+    border: 1px solid var(--midnight);
+}
+
+.btn-primary:hover,
+.primary-btn:hover {
+    background: #263A70;
+    transform: translateY(-3px);
+}
+
+.btn-outline,
+.btn-secondary,
+.secondary-btn {
+    background: transparent;
+    color: var(--midnight);
+    border: 1px solid var(--midnight);
+}
+
+.btn-outline:hover,
+.btn-secondary:hover,
+.secondary-btn:hover {
+    background: var(--midnight);
+    color: white;
+}
+
+
+/* =====================================
+   MANAGEMENT DASHBOARD
+===================================== */
+
+.portal-dashboard {
+    width: 100%;
+    background: var(--background);
+    padding: 100px 8%;
+}
+
+.dashboard-title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.dashboard-title span,
+.section-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.dashboard-title h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 46px;
+    color: var(--midnight);
+    margin-bottom: 12px;
+}
+
+.dashboard-title p {
+    font-size: 16px;
+    color: var(--muted);
+}
+
+
+/* DASHBOARD GRID */
+
+.portal-dashboard .portal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+
+/* DASHBOARD CARDS */
+
+.portal-grid .portal-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: white;
+    color: var(--midnight);
+    border: 1px solid var(--lavender);
+    border-radius: 24px;
+    padding: 32px;
+    min-height: 280px;
+    text-decoration: none;
+    box-shadow: 0 8px 25px rgba(14, 29, 71, 0.06);
+    transition: 0.3s ease;
+}
+
+.portal-grid .portal-card:hover {
+    transform: translateY(-7px);
+    background: var(--light-lavender);
+    box-shadow: 0 15px 35px rgba(14, 29, 71, 0.12);
+}
+
+.portal-icon {
+    width: 62px;
+    height: 62px;
+    background: var(--lavender);
+    color: var(--midnight);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.portal-card h3 {
+    color: var(--midnight);
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.portal-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.portal-link {
+    display: inline-block;
+    color: var(--midnight);
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: auto;
+}
+
+
+/* PROCESS SALE CARD */
+
+.portal-grid .portal-sale {
+    grid-column: 1 / -1;
+    background: var(--midnight);
+    color: white;
+    min-height: 240px;
+}
+
+.portal-grid .portal-sale h3 {
+    color: white;
+}
+
+.portal-grid .portal-sale p,
+.portal-grid .portal-sale .portal-link {
+    color: var(--lavender);
+}
+
+.portal-grid .portal-sale:hover {
+    background: #192D60;
+}
+
+
+/* =====================================
+   PHARMACY SERVICE SECTION
+===================================== */
+
+.service-section,
+.about-section,
+.pharmacy-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    padding: 100px 8%;
+    background: white;
+}
+
+.service-image,
+.about-image {
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.service-image img,
+.about-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.service-content h2,
+.about-content h2,
+.about-text h2,
+.service-text h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 43px;
+    color: var(--midnight);
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.service-content p,
+.about-content p,
+.about-text p,
+.service-text p {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.service-features {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 25px 0 35px;
+}
+
+.service-features div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.service-features i {
+    color: #7960B8;
+    font-size: 19px;
+}
+
+
+/* =====================================
+   BOTTOM BANNER
+===================================== */
+
+.bottom-banner {
+    background: var(--lavender);
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.bottom-banner > i {
+    font-size: 38px;
+    color: var(--midnight);
+    margin-bottom: 20px;
+}
+
+.bottom-banner h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 42px;
+    color: var(--midnight);
+    margin-bottom: 15px;
+}
+
+.bottom-banner p {
+    color: #475372;
+    margin-bottom: 25px;
+}
+
+.banner-button {
+    display: inline-block;
+    background: var(--midnight);
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.banner-button:hover {
+    background: #263A70;
+}
+
+
+/* =====================================
+   INNER PAGES
+===================================== */
+
+.page-banner,
+.page-hero {
+    background: var(--lavender);
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.page-banner span,
+.page-hero span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.page-banner h1,
+.page-banner h2,
+.page-hero h1,
+.page-hero h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 45px;
+    color: var(--midnight);
+    margin: 12px 0;
+}
+
+.page-banner p,
+.page-hero p {
+    color: #475372;
+    font-size: 15px;
+}
+
+.page-container,
+.page-content,
+.content-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 50px 6% 80px;
+}
+
+.page-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* Basic starter pages */
+
+body > main:not(:has(.hero-section)):not(:has(.hero)) {
+    padding: 45px 7%;
+}
+
+body > main > h2 {
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   FORMS
+===================================== */
+
+.form-card,
+.form-container {
+    background: white;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 45px;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: 0 10px 35px rgba(14, 29, 71, 0.06);
+}
+
+.card-icon {
+    width: 65px;
+    height: 65px;
+    background: var(--lavender);
+    color: var(--midnight);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.form-card h2,
+.form-card h3 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.form-card > p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.form-group,
+.form-field {
+    margin-bottom: 23px;
+}
+
+label {
+    display: block;
+    color: var(--midnight);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+input:not([type="hidden"]):not([type="submit"]):not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    width: 100%;
+    padding: 15px 17px;
+    background: #FCFAFF;
+    border: 1px solid #DAD2ED;
+    border-radius: 12px;
+    color: var(--midnight);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #9C85DB;
+    box-shadow: 0 0 0 4px rgba(211, 197, 246, 0.4);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #9298AA;
+}
+
+textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+form > p {
+    margin-bottom: 20px;
+}
+
+button[type="submit"],
+input[type="submit"],
+.submit-button,
+.submit-btn {
+    background: var(--midnight);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 25px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover,
+input[type="submit"]:hover,
+.submit-button:hover,
+.submit-btn:hover {
+    background: #263A70;
+}
+
+.form-card .submit-button,
+.form-card .submit-btn {
+    width: 100%;
+}
+
+
+/* =====================================
+   TABLES
+===================================== */
+
+.table-card,
+.table-container,
+.table-wrapper {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 30px;
+    margin-bottom: 30px;
+    overflow-x: auto;
+    box-shadow: 0 8px 30px rgba(14, 29, 71, 0.05);
+}
+
+.table-card h2,
+.table-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.table-card > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+    background: white;
+    font-size: 14px;
+    margin: 20px 0;
+}
+
+thead,
+th {
+    background: var(--midnight);
+    color: white;
+}
+
+th {
+    padding: 18px 15px;
+    font-weight: 600;
+    text-align: left;
+    border: none;
+}
+
+td {
+    padding: 18px 15px;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    color: var(--midnight);
+}
+
+tbody tr:nth-child(even) {
+    background: #F7F3FF;
+}
+
+tbody tr:hover {
+    background: var(--light-lavender);
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: var(--muted);
+}
+
+
+/* =====================================
+   PATIENT HISTORY & LOW STOCK
+===================================== */
+
+.filter-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.filter-card h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.filter-card > p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.filter-form {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.filter-form .form-group {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   INVENTORY STATISTICS
+===================================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+}
+
+.stat-card p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
+.stat-card h3 {
+    font-size: 35px;
+    color: var(--midnight);
+}
+
+
+/* STOCK STATUS */
+
+.status,
+.status-badge {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.in-stock,
+.available {
+    background: #E0F5E9;
+    color: #226644;
+}
+
+.low-stock {
+    background: #FFF0D5;
+    color: #92600B;
+}
+
+.out-of-stock {
+    background: #FCE2E2;
+    color: #A52C2C;
+}
+
+
+/* =====================================
+   SUCCESS & ERROR MESSAGES
+===================================== */
+
+.success-message,
+.success,
+.alert-success {
+    background: #E7F7ED;
+    color: #226644;
+    border: 1px solid #B9E5CA;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 20px 0;
+}
+
+.error-message,
+.error,
+.alert-error,
+.alert-danger {
+    background: #FDE8E8;
+    color: #A52C2C;
+    border: 1px solid #F0B9B9;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 20px 0;
+}
+
+
+/* PROCESS SALE INFORMATION */
+
+.sale-notice,
+.info-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: var(--light-lavender);
+    border: 1px solid var(--lavender);
+    border-radius: 15px;
+    padding: 22px;
+    margin-top: 25px;
+    color: var(--midnight);
+}
+
+.sale-notice i,
+.info-box i {
+    font-size: 22px;
+}
+
+.sale-notice p,
+.info-box p {
+    color: #475372;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer,
+.site-footer {
+    background: var(--midnight);
+    color: white;
+    padding: 65px 8% 25px;
+    margin-top: auto;
+}
+
+.footer-grid,
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    margin-bottom: 45px;
+}
+
+footer h2 {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+footer h3,
+footer h4 {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+footer p,
+footer a {
+    color: var(--lavender);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+footer p {
+    margin-bottom: 12px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer li {
+    margin-bottom: 12px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(211, 197, 246, 0.25);
+    text-align: center;
+    padding-top: 25px;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .header-container,
+    .header-inner,
+    .nav-container {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .hero-section,
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        min-height: 550px;
+    }
+
+    .hero-content,
+    .hero-text,
+    .hero-left {
+        padding: 60px 8%;
+    }
+
+    .hero-image,
+    .hero-right {
+        min-height: 550px;
+    }
+
+    .portal-dashboard {
+        padding: 70px 6%;
+    }
+
+    .portal-dashboard .portal-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .service-section,
+    .about-section,
+    .pharmacy-section {
+        gap: 35px;
+        padding: 70px 6%;
+    }
+
+    .footer-grid,
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .header-container,
+    .header-inner,
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero-section,
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content,
+    .hero-text,
+    .hero-left {
+        padding: 65px 7%;
+    }
+
+    .hero-section h2,
+    .hero h1,
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .hero-image,
+    .hero-right {
+        min-height: 400px;
+    }
+
+    .portal-dashboard {
+        padding: 55px 5%;
+    }
+
+    .dashboard-title h2 {
+        font-size: 32px;
+    }
+
+    .portal-dashboard .portal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portal-grid .portal-card {
+        min-height: 240px;
+        padding: 25px;
+    }
+
+    .service-section,
+    .about-section,
+    .pharmacy-section {
+        grid-template-columns: 1fr;
+        padding: 55px 6%;
+    }
+
+    .service-image img,
+    .about-image img {
+        height: 300px;
+    }
+
+    .service-content h2,
+    .bottom-banner h2 {
+        font-size: 32px;
+    }
+
+    .page-banner h2,
+    .page-hero h2 {
+        font-size: 32px;
+    }
+
+    .page-container {
+        padding: 30px 5% 50px;
+    }
+
+    .form-card,
+    .form-container,
+    .table-card,
+    .filter-card {
+        padding: 22px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-form .form-group {
+        min-width: 0;
+    }
+
+    .table-card table {
+        min-width: 650px;
+    }
+
+    .footer-grid,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+}
